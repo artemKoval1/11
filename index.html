@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Використання блоків (div) у CSS</h1>
+
+    <h2>Приклад 1: Простий блок</h2>
+    <div class="block block-1">
+        <p>Текст у центрі простого блоку</p>
+    </div>
+
+    <h2>Приклад 2: Вкладений блок</h2>
+    <div class="block outer-1">
+        <div class="block inner-1">
+            <p>Текст у вкладеному блоці</p>
+        </div>
+    </div>
+
+    <h2>Приклад 3: Декілька вкладених блоків (один під одним)</h2>
+    <div class="block outer-2">
+        <div class="block inner-2">
+            <p>Перший вкладений блок</p>
+        </div>
+        <div class="block inner-2">
+            <p>Другий вкладений блок</p>
+        </div>
+    </div>
+    
+    <h2>Приклад 4: Декілька вкладених блоків (блок в блоці в блоці)</h2>
+    <div class="block outer-3">
+        <div class="block inner-3-mid">
+            <div class="block inner-3-core">
+                <p>Текст у ядрі</p>
+            </div>
+        </div>
+    </div>
+    
+    <h2>Приклад 5: Декілька вкладених блоків (поруч)</h2>
+    <div class="block outer-4">
+        <div class="block inner-4-side">
+            <p>Лівий блок</p>
+        </div>
+        <div class="block inner-4-side">
+            <p>Правий блок</p>
+        </div>
+    </div>
+</body>
+</html>
